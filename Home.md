@@ -18,7 +18,8 @@ The movement in the board is on a weighted directed graph, on which Pokemon are 
 ![image](https://user-images.githubusercontent.com/74247437/102523433-34389300-40a0-11eb-8fd2-1072b0942d31.png)
 * Start playing:
 
-![image](https://user-images.githubusercontent.com/74247437/102524022-0dc72780-40a1-11eb-90d5-0bcfe19a2261.png)
+![image](https://user-images.githubusercontent.com/74247437/102534186-073fac80-40af-11eb-8569-60568ef88368.png)
+
 
 
 
