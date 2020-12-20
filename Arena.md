@@ -19,19 +19,24 @@ The grade at the end of the game is the sum of all agent's scores.**
 | Methods        | Description    | 
 |    :---:     |     :---:      |   
 | CL_Agent| * | 
-| update| * | 
-| getSrcNode| *| 
-| toJSON |* | 
-| setMoney| * | 
-| setNextNode| * | 
-| setCurrNode|*|
-| isMoving| *| 
-| toString|*|
-| getID| *| 
-| getLocation| * |
-| getValue| * |
+| update| updates the agent's parameters from data at the JSON file | 
+| getSrcNode| Returns the the next dest of the CL_Agent| 
+| toJSON |Returns the CL_Agent data as JSON format | 
+| setMoney| sets the value parameter of the CL_Agent | 
+| setNextNode| Sets the next dest of the CL_Agent | 
+| setCurrNode|Sets the _curr_node parameter of the CL_Agent|
+| isMoving| Returns true if the CL_Agent is moving| 
+| toString|Returns a string represents a Pokemon|
+| getID| Returns the _id parameter of the CL_Agent| 
+| getLocation| Returns the _pos parameter of the CL_Agent |
+| getValue| Returns the _value parameter of the CL_Agent |
 | getNextNode| * |
-| getSpeed| * |
-| setSpeed| * |
-| CL_Agent| * |
-| CL_Agent| * |
+| getSpeed| Returns the _speed parameter of the CL_Agent |
+| setSpeed| Sets the _speed parameter of the CL_Agent |
+| get_curr_pokemon| * |
+| set_curr_pokemon| * |
+| set_SDT| * |
+| get_curr_edge| * |
+| get_sg_dt| Returns the _sg_dt parameter of the CL_Agent |
+| set_sg_dt| * |
+| compareTo| * |
