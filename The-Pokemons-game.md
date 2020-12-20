@@ -7,31 +7,6 @@ The more Pokemon you catch, the more points you earn!
 There are 24 different levels, with increasing difficulty.
 The movement in the board is on a weighted directed graph, on which Pokemon are randomly scattered, which Agents can catch by moving close to them on the graph.
 
-**1.MyFrame which extends the class : JFrame**
-| Methods        | Description    | 
-|    :---:     |     :---:      |   
-| MyFrame |Constructor | 
-| update | Update the Arena |
-
-**2.MyPanel which extends the class : JPanel**
-| Methods        | Description    | 
-|    :---:     |     :---:      |   
-| MyPanel|Constructor | 
-| update| Update the arena during running | 
-| updateFrame| Update the frame size and the graph | 
-| paint| Paint all objects on the frame | 
-| drawInfo| Draw the information about the game (level, time left, current score) on the game board | 
-| drawGraph| Draw the graph on the game board|
-| drawPokemons|Draw the pokemons on the game board| 
-| drawAgants| Draw the agents on the game board | 
-| drawNode| Draw the nodes of the graph and their id on the game board| 
-| drawEdge| Draw the edges of the graph on the game board | 
-| idPanel| Show a panel which ask the user to insert id| 
-| levelPanel| Show a panel which ask the user to pick a level to play | 
-| resultsPanel| Show a panel in the end of the game with the user results| 
-| getGrade| Get the grade from the string that represents the game | 
-| getMoves| Get the amount of moves from the string that represents the game |
-
 ## Ex2: class that represents the game strategy
 | Methods        | Description    | 
 |    :---:     |     :---:      |   
