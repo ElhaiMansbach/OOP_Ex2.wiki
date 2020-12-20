@@ -1,4 +1,4 @@
-## Part 1: Directed Weighted Graph
+# Part 1: Directed Weighted Graph
 ### General Explanation
 In this project I implemented algorithms for developing a data structure into an directed weighted graph.<br />
 After the data structure implementation, I implemented a bunch of algorithms on the graph including the ability to duplicate the graph, check connectivity, add node/edge, remove node/edge, check edge's weight and calculate the shortest path between source and destination nodes.
@@ -15,8 +15,8 @@ After the data structure implementation, I implemented a bunch of algorithms on 
 | setInfo| Allows changing the remark (meta data) associated with this node| 
 | getTag| Returns the tag associated of the node| 
 | setTag| Allows setting the "tag" value for temporal marking an node - common practice for marking by algorithms| 
-| setKey| ***************** | 
-| toString| ************************ | 
+| setKey| Allow setting the node_data's key | 
+| toString| function that represents the node as a string | 
 
 **2.EdgeData which implements the interface : edge_data**<br />
 | Methods        | Description    | 
@@ -28,8 +28,8 @@ After the data structure implementation, I implemented a bunch of algorithms on 
 | setInfo | Allows changing the remark (meta data) associated with this edge| 
 | getTag |  Returns the tag associated of the edge|
 | setTag| This method allows setting the tag of the edge | 
-| toString| ************************ | 
-| equals| ************************ | 
+| toString| function that represents the edge as a string | 
+| equals| function that checks the equality of edges by all their fields | 
 
 **3.DWGraph_DS which implements the interface : directed_weighted_graph**<br />
 | Methods        | Description    | 
