@@ -1,4 +1,4 @@
-**.DWGraph_Algo which implements the interface : dw_graph_algorithms**<br />
+**DWGraph_Algo which implements the interface : dw_graph_algorithms**<br />
 
 The DWGraph_Algo object contains a graph to activate the algorithms on.<br />
 
@@ -17,4 +17,6 @@ The DWGraph_Algo object contains a graph to activate the algorithms on.<br />
 | bfs|Checking whether the graph is Connectivity - does breadth traversal across the graph and marks the nodes it visited | 
 | getTranspose| Transposes the original graph| 
 | findMinNode| Finds the node with the minimum weight and removes it from the queue | 
-| Json2Graph| Convert a string to a graph | 
+| Json2Graph| Convert a string to a graph | <br/>
+
+**The algorithms represenets the startegy of the game can be found in Ex2 class.**
