@@ -49,3 +49,6 @@ The movement in the board is on a weighted directed graph, on which Pokemon are 
 | getMaxEdge| Find the edge with the highest value | 
 | findClosetAgent| Find the closest agent to the highest valued edge | 
 | distToPokemon| An auxiliary function that calculates the distance between an agent and a Pokemon | 
+
+![image](https://user-images.githubusercontent.com/74247437/102715552-eeb5d900-42de-11eb-86e8-ae738f041e05.png)
+
