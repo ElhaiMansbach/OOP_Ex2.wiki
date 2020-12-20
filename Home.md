@@ -8,7 +8,7 @@ The game is divided into two parts:**<br />
 ## Part 1: Directed Weighted Graph
 ### General Explanation
 In this project I implemented algorithms for developing a data structure into an directed weighted graph.<br />
-After the data structure implementation, I implemented a bunch of algorithms on the graph including the ability to duplicate the graph, check connectivity, check edge's weight and calculate the shortest path between source and destination nodes.
+After the data structure implementation, I implemented a bunch of algorithms on the graph including the ability to duplicate the graph, check connectivity, add node/edge, remove node/edge, check edge's weight and calculate the shortest path between source and destination nodes.
 
 **1. Nodes which implements the interface : node_data**<br />
 | Methods        | Description    | 
@@ -35,8 +35,8 @@ After the data structure implementation, I implemented a bunch of algorithms on 
 | setInfo | Allows changing the remark (meta data) associated with this edge| 
 | getTag |  Returns the tag associated of the edge|
 | setTag| This method allows setting the tag of the edge | 
-| toString| The id of the source node of this edge | 
-| equals| The id of the destination node of this edge | 
+| toString| ************************ | 
+| equals| ************************ | 
 
 **3.DWGraph_DS which implements the interface : directed_weighted_graph**<br />
 | Methods        | Description    | 
@@ -80,45 +80,48 @@ The movement in the board is on a weighted directed graph, on which Pokemon are 
 **1.MyFrame which extends the class : JFrame**
 | Methods        | Description    | 
 |    :---:     |     :---:      |   
-| MyFrame |************ | 
-| update | ************* |
+| MyFrame |Constructor | 
+| update | Update the Arena |
 
 **2.MyPanel which extends the class : JPanel**
 | Methods        | Description    | 
 |    :---:     |     :---:      |   
-| MyPanel|******************** | 
-| update| ***************** | 
-| updateFrame| ****************** | 
-| paint| *********************** | 
-| drawInfo| ******************* | 
-| drawGraph| *********************|
-| drawPokemons|*****************| 
-| drawAgants| ****************** | 
-| drawNode| ************| 
-| drawEdge| ****************** | 
-| idPanel| ************| 
-| levelPanel| ****************** | 
-| resultsPanel| ************| 
-| getGrade| ***************** | 
-| getMoves| ****************** |
+| MyPanel|Constructor | 
+| update| Update the arena during running | 
+| updateFrame| Update the frame size and the graph | 
+| paint| Paint all objects on the frame | 
+| drawInfo| Draw the information about the game (level, time left, current score) on the game board | 
+| drawGraph| Draw the graph on the game board|
+| drawPokemons|Draw the pokemons on the game board| 
+| drawAgants| Draw the agents on the game board | 
+| drawNode| Draw the nodes of the graph and their id on the game board| 
+| drawEdge| Draw the edges of the graph on the game board | 
+| idPanel| Show a panel which ask the user to insert id| 
+| levelPanel| Show a panel which ask the user to pick a level to play | 
+| resultsPanel| Show a panel in the end of the game with the user results| 
+| getGrade| Get the grade from the string that represents the game | 
+| getMoves| Get the amount of moves from the string that represents the game |
 
 ## Ex2: class that represents the game strategy
 | Methods        | Description    | 
 |    :---:     |     :---:      |   
-| run |******************** | 
-| moveAgants| *************** | 
-| nextNode| ****************** | 
-| init| *********************** | 
-| findPokemonSrc| ******************* | 
-| nodeOfPokemons| *********************|
-| bestAdj|*****************| 
-| closetPokemon| ****************** | 
-| resetEdgesTag| ************| 
-| edgeOfPokemon| ****************** | 
-| getMaxEdge| ************| 
-| findClosetAgent| ****************** | 
-| distToPokemon| ************| 
-| getPokemonOnEdge| ***************** | 
+| run |Run the game | 
+| init| Initialize the given game | 
+| initWithoutFrame| Initialize the given game without show the frame | 
+| moveAgants| Moves each of the agents along the edge, in case the agent is on a node the next destination (next edge) is chosen by an algorithm in NextNode method | 
+| nextNode| Move the agents according to a wise algorithm. Each agent move to the closest pokemon which unselected by another agent. If the agent is closet to the highest valued edge and his speed is at most 4,the agent move to that edge instead. | 
+ locateAgents| Locate the agents on the graph next to the highest valued pokemons |
+| findPokemonSrc| Finds the node which we need to get in order to eat the pokemon | 
+| nodeOfPokemons| Connects each pokemon to his edge source node |
+| bestAdj| Finds the adjacent edge with the highest pokemon values | 
+| closetPokemon| Finds the closet pokemon to the agent | 
+| resetEdgesTag| Initializes all the edges to be unvisited | 
+| edgeOfPokemon| Finds the edge on which the pokemon is located | 
+| getPokemonOnEdge| Find the pokemon who stay on the given edge | 
+| getMaxEdge| Find the edge with the highest value | 
+| findClosetAgent| Find the closest agent to the highest valued edge | 
+| distToPokemon| An auxiliary function that calculates the distance between an agent and a Pokemon | 
+
 
 ### How to play?
 **Running the game through "Ex4_Client" class.**
