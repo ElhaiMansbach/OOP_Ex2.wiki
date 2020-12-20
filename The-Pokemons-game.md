@@ -1,4 +1,6 @@
-## Part 2: The Pokemons game
+# Part 2: The Pokemons game
+![image](https://user-images.githubusercontent.com/74247437/102715721-0fcaf980-42e0-11eb-9710-dfc06badde92.png)
+
 ## General Explanation
 In the Pokemon game you have to manage a group of agents that their goal is to catch as many Pokemons as possible, before that time will run out.
 The more Pokemon you catch, the more points you earn!
