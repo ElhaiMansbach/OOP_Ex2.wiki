@@ -3,7 +3,7 @@ This class represents an agent in the game.<br />
 The agent in the game moves during the game on the graph in order to eat Pokemones and collect points.<br />
 
 If an agent catches a Pokemon he gets points and starts to move faster.<br />
-The grade at the end of the game is the sum of all agent's scores.**
+The grade at the end of the game is the sum of all agent's scores.
 
 ## Features:<br /> 
 
