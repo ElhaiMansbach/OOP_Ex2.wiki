@@ -4,8 +4,10 @@
 **The project deals with the construction of the data structure Directed and weighted graph -
 Which will be a platform for the game "Find the Pokémon".<br />
 The game is divided into two parts:**<br />
-**Part 1: Directed Weighted Graph.**
-**Part 2: The Pokemons game.**
+**Part 1: Directed Weighted Graph.**<br />
+**Part 2: The Pokemons game.**<br />
+
+![](https://media4.giphy.com/media/DRfu7BT8ZK1uo/200.webp?cid=ecf05e478r76lunzdpkj2bla4r5okck12fs4k8c6ykg5i76u&rid=200.webp)
 
 ### How to play?
 **Running the game through "Ex4_Client" class.**
