@@ -20,3 +20,5 @@ Each Pokemon has value and worth points, which means that the more Pokemons the 
 | getType| Returns the type of the CL_Pokemon |
 | getValue| Returns the value of the CL_Pokemon |
 | get_edge| Returns the edge of the which the CL_Pokemon is staying on|<br />
+
+![](https://media2.giphy.com/media/l0HlArzMKgWLcCylO/giphy.webp?cid=ecf05e47z6gk1zhnnjcfjciifugy3v70378e9z5zk76siiii&rid=giphy.webp)
