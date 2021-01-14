@@ -1,5 +1,5 @@
-This class represents a Pokemon in the game.<br />
-Each Pokemon has value and worth points, which means that the more Pokemons the agents earn more points they and they getting faster.<br />
+**This class represents a Pokemon in the game.<br />
+Each Pokemon has value and worth points, which means that the more Pokemons the agents earn more points they and they getting faster.<br />**
  ## Features:
 | Features | Description    | 
 |    :---:     |     :---:      |   
